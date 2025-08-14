@@ -21,3 +21,8 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+dune_submission/scorm-package.zip
+dune_submission/src/media/passwords.mp4
+*.zip
+*.mp4
