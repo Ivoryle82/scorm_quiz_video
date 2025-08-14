@@ -1,0 +1,40 @@
+/* ===========================
+   Base & Reset
+=========================== */
+* {
+  font-family: 'Inter', Arial, sans-serif;
+  background: #000000;
+  color: white;
+}
+
+
+.button {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background-color: #a2ff00;
+  color: #000;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 8px;
+  margin-top: 1rem;
+  transition: background-color 0.3s, transform 0.2s;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #88e600;
+  transform: scale(1.05);
+}
+
+.button.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+
+/* Video styling */
+video {
+  max-width: 720px;
+  box-shadow: 0 0 20px rgba(162, 255, 0, 0.5);
+}
+

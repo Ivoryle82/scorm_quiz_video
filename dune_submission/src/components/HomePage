@@ -1,0 +1,45 @@
+import React, { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
+import VideoPlayer from './VideoPlayer';
+
+export const HomePage = () => {
+  const navigate = useNavigate();
+  const [videoCompleted, setVideoCompleted] = useState(false);
+
+  const handleVideoComplete = () => {
+    setVideoCompleted(true);
+  };
+
+  const goToQuiz = () => {
+    navigate('/quiz');
+  };
+
+  return (
+    <div style={{ textAlign: 'center', padding: '20px' }}>
+      <h1>Welcome! Watch the video before taking the quiz</h1>
+      
+      {/* VideoPlayer component */}
+      <VideoPlayer onComplete={handleVideoComplete} />
+
+      {/* Button to navigate to quiz */}
+      <button
+        onClick={goToQuiz}
+        disabled={!videoCompleted}
+        style={{
+          marginTop: '20px',
+          padding: '10px 20px',
+          fontSize: '16px',
+          borderRadius: '8px',
+          border: 'none',
+          backgroundColor: videoCompleted ? '#4caf50' : '#ccc',
+          color: '#fff',
+          cursor: videoCompleted ? 'pointer' : 'not-allowed'
+        }}
+      >
+        Take the Quiz
+      </button>
+
+      {!videoCompleted && <p style={{ color: '#888', marginTop: '10px' }}>Watch the video fully to unlock the quiz.</p>}
+    </div>
+  );
+}

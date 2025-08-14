@@ -918,7 +918,10 @@ further modified by Philip Hutchison
 
         }
     };
-
+    
+    if (typeof module !== "undefined" && module.exports) {
+        module.exports = pipwerks;
+    }
     return pipwerks;
 
 }));

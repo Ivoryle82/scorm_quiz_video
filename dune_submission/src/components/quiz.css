@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Anek+Malayalam:wght@100;200;300;400;500;600;700;800&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Anek Malayalam', sans-serif;
+}
+
+.quiz-screen {
+    background: linear-gradient(90deg, #048000, #50fa99);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.quiz-container {
+    align-items: center;
+    max-width: 500px;
+    width: 100%;
+    border-radius: 8px;
+    padding: 30px 40px;
+    box-shadow: 0 0 15px rgba(27, 152, 68, 0.15);
+}
+
+.quiz-container .active-question-no {
+    font-size: 32px;
+    font-weight: 500;
+    color: #32db18;
+}
+
+.quiz-container .total-question {
+    font-size: 16px;
+    font-weight: 500;
+    color: #888;
+}
+
+.quiz-container h2 {
+    color:white;
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.quiz-container ul {
+    margin-top: 20px;
+    padding: 0;
+}
+
+.quiz-container ul li {
+    list-style: none;
+    color: #2d264b;
+    font-size: 16px;
+    background: #ffffff;
+    border: 1px solid #eaeaea;
+    border-radius: 12px;
+    padding: 11px;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+
+
+.quiz-container ul li.selected-answer {
+    border: 8px solid #00b333;
+}
+
+.quiz-container button {
+    background: linear-gradient(90deg, #048000, #50fa99);
+    border-radius: 9px;
+    font-size: 18px;
+    color: #ffffff;
+    padding: 10px 42px;
+    outline: none;
+    border: none;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.3s ease-in-out;
+}
+
+.quiz-container button:disabled {
+    background: #e7e8e9;
+    color: #9fa3a9;
+    cursor: not-allowed;
+}
+
+.flex-right {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.result h3 {
+    color:white;
+    font-size: 24px;
+    letter-spacing: 1.4px;
+    text-align: center;
+}
+
+.result p {
+    color:white;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.result p span {
+    color: #50f03e;
+    font-size: 22px;
+}
